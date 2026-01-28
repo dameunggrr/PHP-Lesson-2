@@ -10,7 +10,7 @@ $length=$width=$area=0;
     <title>PHP Example 2.4</title>
 </head>
 <body>
-    <form method="POST" action=""></form>
+    <form method="POST" action="">
     <h2>PHP Example 2.4</h2>
 
 <?php 
@@ -27,4 +27,5 @@ if(isset($_POST['compute'])) {
     <p>Area: <input type="text" name="area" value="<?= $area;?>"/></p>
 </form>
 </body>
+
 </html>
